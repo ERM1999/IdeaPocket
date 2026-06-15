@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Casa exterior -->
+    <path
+        android:pathData="M12,2L2,9v13h20V9L12,2z"
+        android:strokeColor="@color/blanco"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Puerta -->
+    <path
+        android:pathData="M9,15h6v7H9z"
+        android:strokeColor="@color/blanco"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+</vector>

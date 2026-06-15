@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">IdeaPocket</string>
+    <string name="subtitulo">Captura tu creatividad</string>
+    <string name="titulo_seccion">Nuevo Tiempo Creativo</string>
+    <string name="seccion_hoy">Hoy</string>
+    <string name="seccion_tiempo">Tiempo</string>
+    <string name="seccion_ideas">ideas</string>
+</resources>

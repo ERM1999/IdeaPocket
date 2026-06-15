@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_color">#6C5CE7</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E5E7EB</color>
+    <color name="background">#1E293B</color>
+    <color name="divider">#4A5568</color>
+
+    <color name="blanco">#FFFFFF</color>
+    <color name="card_background">#2D3748</color>
+    <color name="card_background_dark">#1E293B</color>
+    <color name="icon_tint">#FF9800</color>
+    <color name="gradient_start">#1E3A5F</color>
+    <color name="gradient_end">#2A3B5C</color>
+    <color name="text_blue_soft">#4A90E2</color>
+    <color name="blue_light">#BBDEFB</color>
+    <color name="tag_design">#FF9800</color>
+    <color name="accent_orange">#FF9800</color>
+
+    <!-- Colores para etiquetas -->
+    <color name="tag_work">#FF6B6B</color>
+    <color name="tag_work_bg">#33FF6B6B</color>
+    <color name="tag_work_selected">#FF6B6B</color>
+
+    <color name="tag_hobby">#4ECDC4</color>
+    <color name="tag_hobby_bg">#334ECDC4</color>
+    <color name="tag_hobby_selected">#4ECDC4</color>
+
+    <color name="tag_personal">#FFD166</color>
+    <color name="tag_personal_bg">#33FFD166</color>
+    <color name="tag_personal_selected">#FFD166</color>
+</resources>
